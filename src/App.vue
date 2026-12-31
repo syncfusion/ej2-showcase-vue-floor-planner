@@ -1,5 +1,6 @@
 <template>
   <div>
+    <h1>Vue Floor Planner</h1>
     <div style="display :None"><input type="file" id="fileupload" name="UploadFiles"/></div>
     <ejs-contextmenu id="arrangeContextMenu" :items="dropDownDataSources.arrangeMenuItems" :animationSettings="dialogAnimationSettings" @open="arrangeContextMenuOpen"
       cssClass="arrangeMenu" :beforeClose="arrangeMenuBeforeClose" @select="menuClick($event)" >
